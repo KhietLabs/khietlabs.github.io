@@ -1,1 +1,28 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MediaControl support · KhietLabs</title><style>html{color-scheme:light dark;font:17px/1.6 system-ui,sans-serif}body{max-width:48rem;margin:auto;padding:1.6rem}nav,footer{border-block-end:1px solid #879a92;padding-block:1rem}footer{border-block-end:0;border-block-start:1px solid #879a92}h1{line-height:1.18}a{color:light-dark(#135b49,#99dfc3)}a:focus-visible{outline:3px solid currentColor}article{margin-block:2rem}</style><nav aria-label="Home"><a href="../">KhietLabs</a></nav><main><h1>MediaControl support</h1><p>Open the toolbar on a web page with audio or video, then select the player. Use Settings to save a site profile or restore a backup.</p><details open><summary>Why is a player missing?</summary><p>Start playback and refresh the popup. Browser pages, cross-origin frames, closed shadow trees and some protected players have limited access.</p></details><details><summary>How do I restore the original sound?</summary><p>On Chromium, select Sound and stop the equalizer, or reload the tab. Select 1× and adjust the volume in Playback. Remove the saved profile and global default if they reapply on the next visit. Firefox uses native playback controls.</p></details><details><summary>Where are my settings?</summary><p>In local extension storage. Export a JSON file in Settings to move them to another device. Host access must be granted in each browser.</p></details><section lang="vi"><h2>Hỗ trợ tiếng Việt</h2><p>Mở tiện ích trên trang đang phát video hoặc âm thanh. Chọn đúng trình phát rồi chỉnh tốc độ hay âm lượng. Nếu chưa thấy trình phát, hãy phát nội dung và nhấn Quét lại.</p><p>Trong Cài đặt, bạn có thể xóa cấu hình trang, chọn lại mặc định, sao lưu hoặc nhập JSON. Trên Chromium, tắt bộ chỉnh âm hoặc tải lại thẻ để trả âm thanh về đường phát gốc.</p></section><p><a href="privacy.html">Privacy / Quyền riêng tư</a></p></main><footer>Support / Hỗ trợ · <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a></footer></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediaControl · Adjust the player you choose · KhietLabs</title><meta name="description" content="Change playback speed and volume for a specific player. Save settings for sites you visit often.">
+<meta name="theme-color" content="#082d32"><link rel="canonical" href="https://khietlabs.github.io/mediacontrol/">
+<link rel="alternate" hreflang="en" href="https://khietlabs.github.io/mediacontrol/"><link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/mediacontrol/vi.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="KhietLabs">
+<meta property="og:title" content="MediaControl · Adjust the player you choose · KhietLabs"><meta property="og:description" content="Change playback speed and volume for a specific player. Save settings for sites you visit often.">
+<meta property="og:url" content="https://khietlabs.github.io/mediacontrol/"><meta property="og:image" content="https://khietlabs.github.io/khietlabs.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KhietLabs"><meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../avatar.png">
+<link rel="stylesheet" href="../studio.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="../"><img src="../mark.svg" width="39" height="39" alt="">KhietLabs</a>
+<nav><a href="../#products">Products</a>
+<a class="support" href="#contact">Support</a>
+<a class="lang" hreflang="vi" lang="vi" href="../mediacontrol/vi.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>Tiếng Việt</a></nav></div></header>
+<main id="main"><section class="wrap product block"><div><span class="meta">Browser extension · In testing</span><h1>MediaControl</h1><p>Change playback speed and volume for a specific player. Save settings for sites you visit often.</p>
+<div class="actions"><a class="btn" href="#guide">Read the guide <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="more" href="../mediacontrol/privacy.html">Privacy policy</a></div></div>
+<figure class="shot portrait"><a href="../mediacontrol.png"><img src="../mediacontrol.png" width="370" height="483" alt="MediaControl playback speed and volume controls in Vietnamese"></a></figure></section>
+<div id="guide" class="wrap columns block"><section><h2>Availability</h2>
+<p>This guide describes a test build. There is no public download yet.</p></section>
+<section><h2>Adjust the player you choose</h2><ol><li>Start audio or video, open the toolbar and select the player. Refresh the list if needed.</li><li>Choose a speed and volume. To restore sound on Chromium, stop the equalizer or reload the tab. Select 1× and reset volume. Firefox uses native playback controls.</li><li>Save or remove site profiles and defaults in Settings. Export JSON to move preferences. Grant site access separately in each browser.</li></ol><p>Browser pages, cross-origin frames, closed shadow trees and some protected players can limit access.</p></section></div></main>
+<footer id="contact"><div class="wrap"><span>© 2026 KhietLabs</span>
+<a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a><a href="https://github.com/KhietLabs">GitHub ↗</a></div></footer>
+</body></html>
