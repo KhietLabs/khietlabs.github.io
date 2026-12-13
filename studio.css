@@ -75,6 +75,18 @@ code{overflow-wrap:anywhere}
 .policy h1{font-size:clamp(28px,4.1vw,54px);margin:32px 0}
 .policy p{margin:18px 0}
 :lang(vi) :is(h1,h2,h3){line-height:1.16;letter-spacing:-.036em}
+.card:nth-child(3) .shot{background:linear-gradient(145deg,#bcdfed,#89c7ca)}
+@media(min-width:1060px){
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card .copy{padding:24px}
+.card h3{font-size:clamp(23px,2.05vw,28px)}
+.card .shot img{width:100%}
+.card .portrait img{width:87%}
+}
+@media(min-width:701px) and (max-width:1059px){
+.card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.card:last-child .shot{height:auto;max-height:310px}
+}
 @media(max-width:960px){
 .product{grid-template-columns:1fr;gap:32px}
 .product .shot img{max-height:480px;width:auto}
