@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ImageFit · Resize a batch of photos · KhietLabs</title><meta name="description" content="Preview JPEG and PNG exports on Windows. Save new copies while keeping the original files.">
+<title>ImageFit · Resize images offline on Windows · KhietLabs</title><meta name="description" content="Preview JPEG and PNG exports on Windows. Save new copies while keeping the original files.">
 <meta name="theme-color" content="#082d32"><link rel="canonical" href="https://khietlabs.github.io/imagefit/">
 <link rel="alternate" hreflang="en" href="https://khietlabs.github.io/imagefit/"><link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/imagefit/vi.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="KhietLabs">
-<meta property="og:title" content="ImageFit · Resize a batch of photos · KhietLabs"><meta property="og:description" content="Preview JPEG and PNG exports on Windows. Save new copies while keeping the original files.">
+<meta property="og:title" content="ImageFit · Resize images offline on Windows · KhietLabs"><meta property="og:description" content="Preview JPEG and PNG exports on Windows. Save new copies while keeping the original files.">
 <meta property="og:url" content="https://khietlabs.github.io/imagefit/"><meta property="og:image" content="https://khietlabs.github.io/khietlabs.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="KhietLabs"><meta property="og:locale" content="en_US">
@@ -22,7 +22,10 @@
 <figure class="shot"><a href="../imagefit.png"><img src="../imagefit.png" width="1200" height="850" alt="ImageFit on Windows with a sample landscape and JPEG export settings in Vietnamese"></a></figure></section>
 <div id="guide" class="wrap columns block"><section><h2>Availability</h2>
 <p>This guide describes a test build. There is no public download yet.</p></section>
-<section><h2>Resize a batch of photos</h2><ol><li>Extract the portable Windows x64 archive to a new folder and open ImageFit.exe.</li><li>Add JPEG or PNG files. Set the size and output format, then select an existing destination folder.</li><li>Preview the batch before saving. Check the new copies before sharing.</li></ol><p>If a row fails, check write access and free space. Remove completed rows before retrying.</p></section></div></main>
+<section><h2>Resize a batch of photos</h2><ol><li>Extract the portable Windows x64 archive to a new folder and open ImageFit.exe.</li><li>Add JPEG or PNG files. Set the size and output format, then select an existing destination folder.</li><li>Preview the batch before saving. Check the new copies before sharing.</li></ol><p>If a row fails, check write access and free space. Remove completed rows before retrying.</p></section></div><section class="wrap block example" id="example">
+<div><span class="meta">Example</span><h2>Resize PNG images and keep transparency on Windows</h2><p>In the test build, choose PNG as the output format. Preview a copy and check the transparent edges before saving.</p></div>
+<div><dl><dt>Input</dt><dd>Original · PNG with transparency</dd><dt>Result</dt><dd>Copy · PNG preserves transparency</dd></dl>
+<details><summary>Why does JPEG show a white background?</summary><p>JPEG has no alpha channel. ImageFit places transparent pixels on white when you select JPEG. Choose PNG for cutouts and logos.</p></details></div></section></main>
 <footer id="contact"><div class="wrap"><span>© 2026 KhietLabs</span>
 <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a><a href="https://github.com/KhietLabs">GitHub ↗</a></div></footer>
 </body></html>
