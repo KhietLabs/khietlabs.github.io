@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LinkCleaner · Share a shorter link · KhietLabs</title><meta name="description" content="Check where a link leads and remove common tracking parameters before you copy it.">
+<title>LinkCleaner · Remove URL tracking parameters · KhietLabs</title><meta name="description" content="Check where a link leads and remove common tracking parameters before you copy it.">
 <meta name="theme-color" content="#082d32"><link rel="canonical" href="https://khietlabs.github.io/linkcleaner/">
 <link rel="alternate" hreflang="en" href="https://khietlabs.github.io/linkcleaner/"><link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/linkcleaner/vi.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="KhietLabs">
-<meta property="og:title" content="LinkCleaner · Share a shorter link · KhietLabs"><meta property="og:description" content="Check where a link leads and remove common tracking parameters before you copy it.">
+<meta property="og:title" content="LinkCleaner · Remove URL tracking parameters · KhietLabs"><meta property="og:description" content="Check where a link leads and remove common tracking parameters before you copy it.">
 <meta property="og:url" content="https://khietlabs.github.io/linkcleaner/"><meta property="og:image" content="https://khietlabs.github.io/khietlabs.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="KhietLabs"><meta property="og:locale" content="en_US">
@@ -17,13 +17,16 @@
 <nav><a href="../#products">Products</a>
 <a class="support" href="#contact">Support</a>
 <a class="lang" hreflang="vi" lang="vi" href="../linkcleaner/vi.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>Tiếng Việt</a></nav></div></header>
-<main id="main"><section class="wrap product block"><div><span class="meta">Chrome &amp; Edge · Free · 0.1.1</span><h1>LinkCleaner</h1><p>Check where a link leads and remove common tracking parameters before you copy it.</p>
-<div class="actions"><a class="btn" href="https://github.com/KhietLabs/LinkCleaner/releases/download/v0.1.1/LinkCleaner-0.1.1.zip">Download ZIP · 0.1.1 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="more" href="../linkcleaner/privacy.html">Privacy policy</a></div></div>
+<main id="main"><section class="wrap product block"><div><span class="meta">Free · Microsoft Edge · 0.1.1</span><h1>LinkCleaner</h1><p>Check where a link leads and remove common tracking parameters before you copy it.</p>
+<div class="actions"><a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi">Install on Microsoft Edge</a><a class="more" href="https://github.com/KhietLabs/LinkCleaner/releases/download/v0.1.1/LinkCleaner-0.1.1.zip">Manual ZIP · 0.1.1 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="more" href="../linkcleaner/privacy.html">Privacy policy</a></div></div>
 <figure class="shot portrait"><a href="../linkcleaner.png"><img src="../linkcleaner.png" width="390" height="462" alt="LinkCleaner showing the original URL and a shorter result in Vietnamese"></a></figure></section>
 <div id="guide" class="wrap columns block"><section><h2>Manual installation</h2><ol><li>Extract the ZIP into a folder you will keep. Find the directory containing manifest.json.</li><li>Open chrome://extensions or edge://extensions on your computer. Enable Developer mode only if your browser allows it.</li><li>Choose Load unpacked and select that directory. Keep the folder in place. This manual build has no automatic updates or store signature.</li></ol>
 <a href="https://github.com/KhietLabs/LinkCleaner/releases/tag/v0.1.1">Release notes on GitHub</a>
 <details><summary>SHA-256 · LinkCleaner-0.1.1.zip</summary><code>a520a6ac7039fec039334d7ba760e4fe48dc2ab58ad380d7a802a2d33d17320d</code></details></section>
-<section><h2>Share a shorter link</h2><ol><li>Paste an HTTP or HTTPS link, or use the link’s context menu.</li><li>Compare the original address with the result. For supported redirects, inspect the destination before choosing it.</li><li>Choose Copy to share it. Use original restores the input. Add an exact host to exceptions to keep its links intact.</li></ol><p>Try https://example.org/read?id=7&amp;utm_source=demo. The result keeps id=7. If a link stops working, use the original.</p></section></div></main>
+<section><h2>Share a shorter link</h2><ol><li>Paste an HTTP or HTTPS link, or use the link’s context menu.</li><li>Compare the original address with the result. For supported redirects, inspect the destination before choosing it.</li><li>Choose Copy to share it. Use original restores the input. Add an exact host to exceptions to keep its links intact.</li></ol><p>Try https://example.org/read?id=7&amp;utm_source=demo. The result keeps id=7. If a link stops working, use the original.</p></section></div><section class="wrap block example" id="example">
+<div><span class="meta">Example</span><h2>Remove tracking parameters without losing a product ID</h2><p>Paste the sample link into LinkCleaner. Compare both addresses before copying.</p></div>
+<div><dl><dt>Input</dt><dd>https://example.org/item?id=7&amp;utm_source=mail#details</dd><dt>Result</dt><dd>https://example.org/item?id=7#details</dd></dl>
+<details><summary>What if the cleaned link stops working?</summary><p>Choose Use original. Add the exact host to Site exceptions if that site requires the original parameters. Keep signed addresses private.</p></details></div></section></main>
 <footer id="contact"><div class="wrap"><span>© 2026 KhietLabs</span>
 <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a><a href="https://github.com/KhietLabs">GitHub ↗</a></div></footer>
 </body></html>
