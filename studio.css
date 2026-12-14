@@ -123,3 +123,13 @@ footer .wrap{gap:4px 16px}
 }
 @media(max-width:400px){nav a:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+
+.actions{flex-wrap:wrap}
+.example{border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}
+.example>div{min-width:0}.example h2{font-size:clamp(28px,3vw,42px);margin:12px 0 18px}
+.example dl{background:var(--ink);color:white;border-radius:18px;margin:0;padding:24px}
+.example dt{font-size:14px;color:#bdf576;font-weight:650}
+.example dd{font:16px/1.55 Consolas,monospace;margin:5px 0 0;overflow-wrap:anywhere}
+.example dd+dt{border-top:1px solid #547776;padding-top:16px;margin-top:16px}
+.example summary{overflow-wrap:anywhere;min-height:44px}.example summary:focus-visible{outline:3px solid var(--deep)}
+@media(max-width:760px){.example{grid-template-columns:1fr;gap:24px}.example dl{padding:18px}}
