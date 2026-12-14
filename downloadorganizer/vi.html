@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DownloadOrganizer · Sắp xếp ngay khi tải tệp · KhietLabs</title><meta name="description" content="Phân loại tệp mới theo đuôi tệp, máy chủ hoặc tên tệp. Xem trước đường dẫn trước khi lưu quy tắc.">
+<title>DownloadOrganizer · Phân loại tệp tải theo quy tắc · KhietLabs</title><meta name="description" content="Phân loại tệp mới theo đuôi tệp, máy chủ hoặc tên tệp. Xem trước đường dẫn trước khi lưu quy tắc.">
 <meta name="theme-color" content="#082d32"><link rel="canonical" href="https://khietlabs.github.io/downloadorganizer/vi.html">
 <link rel="alternate" hreflang="en" href="https://khietlabs.github.io/downloadorganizer/"><link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/downloadorganizer/vi.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="KhietLabs">
-<meta property="og:title" content="DownloadOrganizer · Sắp xếp ngay khi tải tệp · KhietLabs"><meta property="og:description" content="Phân loại tệp mới theo đuôi tệp, máy chủ hoặc tên tệp. Xem trước đường dẫn trước khi lưu quy tắc.">
+<meta property="og:title" content="DownloadOrganizer · Phân loại tệp tải theo quy tắc · KhietLabs"><meta property="og:description" content="Phân loại tệp mới theo đuôi tệp, máy chủ hoặc tên tệp. Xem trước đường dẫn trước khi lưu quy tắc.">
 <meta property="og:url" content="https://khietlabs.github.io/downloadorganizer/vi.html"><meta property="og:image" content="https://khietlabs.github.io/khietlabs.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="KhietLabs"><meta property="og:locale" content="vi_VN">
@@ -23,7 +23,10 @@
 <div id="guide" class="wrap columns block"><section><h2>Cài đặt thủ công</h2><ol><li>Giải nén ZIP vào thư mục bạn sẽ giữ lại. Tìm thư mục chứa manifest.json.</li><li>Mở chrome://extensions hoặc edge://extensions trên máy tính. Chỉ bật Chế độ dành cho nhà phát triển nếu trình duyệt cho phép.</li><li>Chọn Tải tiện ích đã giải nén rồi chọn thư mục đó. Giữ nguyên thư mục. Bản cài thủ công không tự cập nhật và chưa có chữ ký của cửa hàng.</li></ol>
 <a href="https://github.com/KhietLabs/DownloadOrganizer/releases/tag/v0.1.1">Ghi chú phát hành trên GitHub</a>
 <details><summary>SHA-256 · DownloadOrganizer-0.1.1.zip</summary><code>4fe783429c7d76f9ed8acb65119bb7f4ba2fcd33b1f689f6c5ced1abdd91ffff</code></details></section>
-<section><h2>Sắp xếp ngay khi tải tệp</h2><ol><li>Mở tiện ích, nhập đuôi tệp và tên thư mục con trong Tải xuống.</li><li>Thử tên tệp và URL cuối sau khi chuyển hướng. Đưa quy tắc cụ thể lên đầu. Quy tắc khớp đầu tiên được áp dụng.</li><li>Bật sắp xếp rồi lưu. Thử tải một tệp mới qua HTTP hoặc HTTPS trong cửa sổ thường.</li></ol><p>Các tệp cũ vẫn ở nguyên vị trí. Khi trùng tên, tiện ích yêu cầu giữ cả hai tệp. Trình duyệt hoặc tiện ích khác có thể đổi đường dẫn đề xuất.</p></section></div></main>
+<section><h2>Sắp xếp ngay khi tải tệp</h2><ol><li>Mở tiện ích, nhập đuôi tệp và tên thư mục con trong Tải xuống.</li><li>Thử tên tệp và URL cuối sau khi chuyển hướng. Đưa quy tắc cụ thể lên đầu. Quy tắc khớp đầu tiên được áp dụng.</li><li>Bật sắp xếp rồi lưu. Thử tải một tệp mới qua HTTP hoặc HTTPS trong cửa sổ thường.</li></ol><p>Các tệp cũ vẫn ở nguyên vị trí. Khi trùng tên, tiện ích yêu cầu giữ cả hai tệp. Trình duyệt hoặc tiện ích khác có thể đổi đường dẫn đề xuất.</p></section></div><section class="wrap block example" id="example">
+<div><span class="meta">Ví dụ</span><h2>Xem trước thư mục tải xuống trước khi bật quy tắc</h2><p>Nhập report.txt vào phần xem trước. Đặt thư mục Documents cho quy tắc txt và thêm tiền tố Team-. Kiểm tra kết quả rồi mới bật và lưu.</p></div>
+<div><dl><dt>Đầu vào</dt><dd>report.txt</dd><dt>Kết quả</dt><dd>Documents/Team-report.txt</dd></dl>
+<details><summary>Tệp cũ có bị chuyển đi không?</summary><p>Tệp cũ giữ nguyên vị trí. Chỉ tệp tải mới khớp quy tắc được xử lý. Nếu khớp nhiều quy tắc, đưa quy tắc cụ thể hơn lên trước.</p></details></div></section></main>
 <footer id="contact"><div class="wrap"><span>© 2026 KhietLabs</span>
 <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a><a href="https://github.com/KhietLabs">GitHub ↗</a></div></footer>
 </body></html>
