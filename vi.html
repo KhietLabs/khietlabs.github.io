@@ -1,11 +1,13 @@
 ﻿<!doctype html>
 <html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nền tảng Vận hành Bảo mật &amp; Công cụ Cục bộ · KhietLabs</title><meta name="description" content="Điều phối sự cố và bàn giao ca NOC/SOC tự host (KhietLabs Ops), nhận diện liên kết giả mạo Punycode và bộ tiện ích trình duyệt xử lý cục bộ của KhietLabs.">
-<meta name="theme-color" content="#082d32"><link rel="canonical" href="https://khietlabs.github.io/vi.html">
+<title>KhietLabs · Nền tảng Điều phối Bảo mật &amp; Bộ Tiện ích Cục bộ</title>
+<meta name="description" content="Nền tảng điều phối sự cố &amp; bàn giao ca NOC/SOC tự host (KhietLabs Ops) cùng bộ tiện ích trình duyệt Manifest V3 bảo mật, không thu thập dữ liệu của KhietLabs.">
+<meta name="theme-color" content="#051a1e"><link rel="canonical" href="https://khietlabs.github.io/vi.html">
 <link rel="alternate" hreflang="en" href="https://khietlabs.github.io/"><link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/vi.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="KhietLabs">
-<meta property="og:title" content="Nền tảng Vận hành Bảo mật &amp; Công cụ Cục bộ · KhietLabs"><meta property="og:description" content="Điều phối sự cố và bàn giao ca NOC/SOC tự host (KhietLabs Ops), nhận diện liên kết giả mạo Punycode và bộ tiện ích trình duyệt xử lý cục bộ của KhietLabs.">
+<meta property="og:title" content="KhietLabs · Nền tảng Điều phối Bảo mật &amp; Bộ Tiện ích Cục bộ">
+<meta property="og:description" content="Nền tảng điều phối sự cố &amp; bàn giao ca NOC/SOC tự host (KhietLabs Ops) cùng bộ tiện ích trình duyệt Manifest V3 bảo mật, không thu thập dữ liệu.">
 <meta property="og:url" content="https://khietlabs.github.io/vi.html"><meta property="og:image" content="https://khietlabs.github.io/khietlabs.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="KhietLabs"><meta property="og:locale" content="vi_VN">
@@ -13,43 +15,156 @@
 <link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./avatar.png">
 <link rel="stylesheet" href="./studio.css"></head>
 <body><a class="skip" href="#main">Đến nội dung</a>
-<header><div class="wrap"><a class="brand" href="./vi.html"><img src="./mark.svg" width="39" height="39" alt="">KhietLabs</a>
-<nav><a href="./vi.html#flagship">KhietLabs Ops</a>
-<a href="./vi.html#products">Tiện ích</a>
+<header><div class="wrap"><a class="brand" href="./vi.html"><img src="./mark.svg" width="36" height="36" alt="">KhietLabs</a>
+<nav><a href="#flagship">KhietLabs Ops</a>
+<a href="#products">Bộ Tiện ích v0.3</a>
+<a class="support" href="#desktop">Máy tính</a>
 <a class="support" href="https://github.com/KhietLabs">GitHub</a>
 <a class="lang" hreflang="en" lang="en" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a></nav></div></header>
-<main id="main"><div class="hero"><div class="wrap"><div class="intro"><h1>Vận hành bảo mật <em>và công cụ cục bộ.</em></h1>
-<p>Nền tảng điều phối sự cố, đối soát bằng chứng và bàn giao ca cho đội NOC/SOC, cùng bộ tiện ích bảo mật &amp; năng suất chạy hoàn toàn trên thiết bị.</p>
-<div class="actions"><a class="btn" href="#flagship">Xem KhietLabs Ops <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div></div>
-<div class="folds" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i></div></div>
+
+<main id="main">
+<div class="hero"><div class="wrap"><div class="intro">
+<span class="eyebrow">● Không thu thập dữ liệu · Xử lý tại máy · Mã nguồn mở</span>
+<h1>Vận hành bảo mật <em>và công cụ cục bộ.</em></h1>
+<p>Nền tảng điều phối sự cố, dự báo SLA và bàn giao ca chặt chẽ cho đội ngũ NOC/SOC, kết hợp cùng bộ tiện ích bảo mật &amp; năng suất Manifest V3 chạy hoàn toàn trên thiết bị.</p>
+<div class="actions">
+<a class="btn" href="https://khietlabs-ops.khietlabs.workers.dev/">Dùng thử Phòng trực Live <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="btn-ghost" href="#products">Xem Bộ Tiện ích v0.3</a>
+</div></div></div>
+<div class="folds" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i></div></div>
+
+<div class="wrap">
+<div class="trust-strip">
+  <div class="trust-item"><strong>0 Byte</strong><span>Không gửi telemetry hay dữ liệu người dùng ra ngoài</span></div>
+  <div class="trust-item"><strong>4,5 ms</strong><span>Động cơ dự báo nguy cơ trễ hạn SLA tuần tự</span></div>
+  <div class="trust-item"><strong>MV3 · v0.3.0</strong><span>Bộ tiện ích trình duyệt quyền tối thiểu</span></div>
+  <div class="trust-item"><strong>SHA-256</strong><span>Đóng gói đối chiếu mã băm &amp; ký số Ed25519</span></div>
+</div>
+</div>
 
 <section class="wrap block" id="flagship">
-<div class="row"><h2>Nền tảng Điều phối &amp; Bảo mật Vận hành</h2><p>Windows x64 &amp; Docker Linux đa máy trạm</p></div>
-<div class="product">
-<div><span class="meta">Sản phẩm chủ lực · Phòng trực NOC &amp; SOC · v20.1</span>
+<div class="row"><h2>Nền tảng Điều phối &amp; Bảo mật Vận hành</h2><p>Tự host trên Windows x64 &amp; Docker Linux đa máy trạm</p></div>
+<div class="flagship-card product">
+<div>
+<span class="meta">Sản phẩm chủ lực · Phòng trực NOC &amp; SOC · v20.1</span>
 <h3>KhietLabs Ops</h3>
-<p>Đọc cảnh báo chỉ-đọc từ Zabbix 7 và Wazuh, dự báo nguy cơ trễ hạn SLA tuần tự trong 4,5 ms, giữ nguyên trách nhiệm chủ cũ đến khi đồng nghiệp xác nhận nhận ca, mã hóa kho nhóm bằng Windows DPAPI / AES-256-GCM, TOTP 2FA, Webhook cảnh báo và mTLS 1.3.</p>
+<p>Đồng bộ cảnh báo chỉ-đọc từ Zabbix 7 và Wazuh, dự báo nguy cơ trễ SLA tuần tự trong 4,5 ms, bắt buộc xác nhận hai chiều khi bàn giao ca và bắn cảnh báo Webhook chống SSRF từ kho mã hóa cục bộ.</p>
+<div class="pills">
+  <span class="pill">Zabbix 7 &amp; Wazuh</span>
+  <span class="pill">Kho DPAPI + AES-256-GCM</span>
+  <span class="pill">TOTP 2FA &amp; mTLS 1.3</span>
+  <span class="pill">Cấp phép Ed25519 Offline</span>
+  <span class="pill">Hỗ trợ Docker</span>
+</div>
 <div class="actions">
-<a class="btn" href="https://khietlabs-ops.khietlabs.workers.dev/">Dùng thử Phòng trực <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-<a class="more" href="https://github.com/KhietLabs/KhietLabs-Ops">Kiến trúc &amp; Mã nguồn GitHub ↗</a>
+<a class="btn" href="https://khietlabs-ops.khietlabs.workers.dev/">Mở bản Demo Phòng trực <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="more" href="https://github.com/KhietLabs/KhietLabs-Ops">Mã nguồn GitHub &amp; Docker ↗</a>
 <a class="more" href="https://khietlabs-ops.khietlabs.workers.dev/mau-ban-giao-ca">Mẫu biên bản giao ca miễn phí ↗</a>
 </div></div>
 <figure class="shot"><a href="https://khietlabs-ops.khietlabs.workers.dev/"><img loading="eager" src="khietlabs-ops.png" width="1440" height="960" alt="Giao diện phòng trực KhietLabs Ops theo dõi SLA Zabbix và Wazuh"></a></figure>
 </div></section>
 
-<section class="wrap list block" id="products"><div class="row"><h2>Tiện ích bảo mật &amp; trình duyệt</h2><p>Mã nguồn mở Manifest V3 trên Chrome và Edge</p></div><div class="grid"><article class="card"><div class="shot portrait"><img loading="lazy" src="linkcleaner.png" width="390" height="462" alt="LinkCleaner hiển thị liên kết gốc và kết quả rút gọn"></div>
-<div class="copy"><span class="meta">Miễn phí · Microsoft Edge &amp; GitHub · 0.2.0 Security</span><h3>LinkCleaner</h3><p>Phát hiện tên miền giả mạo Punycode/Homograph (xn--), bóc tách đích chuyển hướng (Google, Outlook SafeLinks) và gỡ tham số theo dõi ngay tại máy.</p>
-<a class="more" href="linkcleaner/vi.html">Tải LinkCleaner <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article><article class="card"><div class="shot"><img loading="lazy" src="tabmanager.png" width="1280" height="800" alt="Tìm thẻ và chọn trang trong phiên đã lưu"></div>
-<div class="copy"><span class="meta">Miễn phí · Chrome Store &amp; GitHub · 0.2.0</span><h3>TabManager</h3><p>Đóng nhanh thẻ trùng dư (ưu tiên giữ thẻ đã ghim), chép danh sách Markdown và khôi phục phiên có chọn lọc.</p>
-<a class="more" href="tabmanager/vi.html">Tải TabManager <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article><article class="card"><div class="shot portrait"><img loading="lazy" src="mediacontrol.png" width="370" height="483" alt="Thanh chỉnh tốc độ và âm lượng của MediaControl"></div>
-<div class="copy"><span class="meta">Miễn phí · Chrome Store &amp; GitHub · 0.2.0</span><h3>MediaControl</h3><p>Lưu tốc độ &amp; âm lượng theo trang, bật hình nổi (PiP) và bộ lọc âm EQ cục bộ với chế độ Rõ lời &amp; Ban đêm.</p>
-<a class="more" href="mediacontrol/vi.html">Tải MediaControl <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article><article class="card"><div class="shot"><img loading="lazy" src="downloadorganizer.png" width="1280" height="967" alt="Bản xem trước và thứ tự quy tắc trong DownloadOrganizer"></div>
-<div class="copy"><span class="meta">Chrome &amp; Edge · Miễn phí · 0.2.0</span><h3>DownloadOrganizer</h3><p>Tự động cô lập tệp thực thi giả dạng hai đuôi (*.pdf.exe), phân loại tải xuống theo quy tắc và sao lưu JSON.</p>
-<a class="more" href="downloadorganizer/vi.html">Tải DownloadOrganizer <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article></div></section>
+<section class="wrap list block" id="products">
+<div class="row"><h2>Bộ Tiện ích Bảo mật &amp; Trình duyệt</h2><p>Manifest V3 · Quyền tối thiểu · Phiên bản Studio v0.3.0</p></div>
+<div class="grid">
 
-<section class="wrap list block"><div class="row"><h2>Tiện ích máy tính</h2><p>Ứng dụng gốc miễn phí cho Windows x64 · v0.2.0</p></div><article><img src="imagefit-icon.png" alt="" loading="lazy" width="56" height="56"><h3>ImageFit</h3>
-<p>Đổi kích thước loạt ảnh JPEG/PNG ngoại tuyến, tự động xóa sạch EXIF/GPS, khung 1:1 &amp; 16:9 và ép trần dung lượng KB.</p><a class="more" href="imagefit/vi.html" aria-label="ImageFit hướng dẫn">Tải về &amp; hướng dẫn <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></article></section></main>
-<footer id="contact"><div class="wrap"><span>© 2026 KhietLabs</span>
+<article class="card">
+<div class="shot"><img loading="lazy" src="linkcleaner-hero.png" width="1280" height="800" alt="LinkCleaner v0.3.0 gỡ tham số theo dõi và chặn tên miền giả mạo Punycode"></div>
+<div class="copy">
+<span class="meta">Edge Store &amp; GitHub · Miễn phí · v0.3.0 Security</span>
+<h3>LinkCleaner</h3>
+<p>Gỡ sạch mã theo dõi UTM/click-ID, bóc đích chuyển hướng Google &amp; Outlook SafeLinks và cảnh báo tên miền lừa đảo Punycode (xn--) ngay trên máy — tích hợp menu chuột phải Chép nhanh.</p>
+<div class="pills">
+  <span class="pill">Chống giả mạo Punycode</span>
+  <span class="pill">Chuột phải Làm sạch &amp; Chép</span>
+  <span class="pill">Bóc tách SafeLinks</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi">Cài trên Edge</a>
+  <a class="more" href="linkcleaner/vi.html">Hướng dẫn &amp; ZIP v0.3.0 →</a>
+</div>
+</div></article>
+
+<article class="card">
+<div class="shot"><img loading="lazy" src="tabmanager.png" width="1280" height="800" alt="Không gian quản lý thẻ TabManager v0.3.0 với chỉ số KPI và phiên đã lưu"></div>
+<div class="copy">
+<span class="meta">Chrome Web Store &amp; GitHub · Miễn phí · v0.3.0</span>
+<h3>TabManager</h3>
+<p>Trung tâm quản lý phiên làm việc: thống kê KPI trực quan, 1-click Tự nhóm thẻ theo tên miền, đóng thẻ trùng dư (giữ an toàn thẻ ghim), chép Markdown và khôi phục phiên có chọn lọc.</p>
+<div class="pills">
+  <span class="pill">1-Click Nhóm theo Tên miền</span>
+  <span class="pill">Dọn thẻ trùng giữ thẻ ghim</span>
+  <span class="pill">Lưu &amp; Khôi phục Phiên</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/khietlabs-tabmanager/elpiimniechpoamkdiienpnhandfeidj">Cài trên Chrome</a>
+  <a class="more" href="tabmanager/vi.html">Hướng dẫn &amp; ZIP v0.3.0 →</a>
+</div>
+</div></article>
+
+<article class="card">
+<div class="shot"><img loading="lazy" src="mediacontrol-hero.png" width="1280" height="800" alt="Bàn điều khiển âm thanh MediaControl v0.3.0 với khuếch đại 600% và chế độ ban đêm"></div>
+<div class="copy">
+<span class="meta">Chrome Web Store &amp; GitHub · Miễn phí · v0.3.0</span>
+<h3>MediaControl</h3>
+<p>Bàn điều khiển phát &amp; Web Audio chuyên nghiệp: nhớ tốc độ/âm lượng riêng từng trang, bật hình nổi (PiP), khuếch đại âm thanh tới 600% chống vỡ tiếng kèm chế độ Rõ lời &amp; Ban đêm.</p>
+<div class="pills">
+  <span class="pill">Khuếch đại 600% chống vỡ tiếng</span>
+  <span class="pill">EQ Rõ lời &amp; Ban đêm</span>
+  <span class="pill">PiP &amp; Nhớ cấu hình trang</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/khietlabs-mediacontrol/ipfiachkcgabdaeipipdmmcomigpnljo">Cài trên Chrome</a>
+  <a class="more" href="mediacontrol/vi.html">Hướng dẫn &amp; ZIP v0.3.0 →</a>
+</div>
+</div></article>
+
+<article class="card">
+<div class="shot"><img loading="lazy" src="downloadorganizer.png" width="1280" height="800" alt="DownloadOrganizer v0.3.0 cô lập tệp mã độc ngụy trang hai đuôi .pdf.exe"></div>
+<div class="copy">
+<span class="meta">Chrome &amp; Edge · Miễn phí · v0.3.0 Security</span>
+<h3>DownloadOrganizer</h3>
+<p>Tự động cô lập tệp thực thi ngụy trang hai đuôi (*.pdf.exe, *.jpg.scr) vào Quarantine/, mô phỏng quy tắc phân loại trực tiếp trước khi lưu và hỗ trợ xuất/nhập cấu hình JSON.</p>
+<div class="pills">
+  <span class="pill">Cô lập mã độc .pdf.exe</span>
+  <span class="pill">Mô phỏng quy tắc trực tiếp</span>
+  <span class="pill">Sao lưu JSON</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://github.com/KhietLabs/DownloadOrganizer/releases/download/v0.3.0/DownloadOrganizer-0.3.0.zip">Tải ZIP v0.3.0</a>
+  <a class="more" href="downloadorganizer/vi.html">Hướng dẫn cài đặt →</a>
+</div>
+</div></article>
+
+</div></section>
+
+<section class="wrap list block" id="desktop">
+<div class="row"><h2>Ứng dụng Máy tính Gốc (Native)</h2><p>Gọn nhẹ 60 KB, không cần cài đặt thêm cho Windows x64 · v0.2.0</p></div>
+<div class="desktop-card">
+<div>
+<div class="desktop-head">
+  <img src="imagefit-icon.png" alt="" loading="lazy" width="52" height="52">
+  <div>
+    <span class="meta" style="margin-bottom:2px">Windows 10/11 x64 · 60 KB Native EXE · v0.2.0</span>
+    <h3>ImageFit</h3>
+  </div>
+</div>
+<p style="margin:10px 0 18px">Đổi kích thước và chuyển đổi hàng loạt ảnh JPEG/PNG ngoại tuyến 100%. Tự động xóa sạch siêu dữ liệu EXIF/GPS nhạy cảm và tìm kiếm nhị phân mức nén tối ưu để ép chuẩn trần dung lượng KB.</p>
+<div class="pills">
+  <span class="pill">Ép trần dung lượng Max-KB</span>
+  <span class="pill">Xóa sạch EXIF &amp; định vị GPS</span>
+  <span class="pill">Khung mẫu 1:1 · 16:9 · 4:3</span>
+</div>
+<div class="actions">
+  <a class="btn btn-sm" href="https://github.com/KhietLabs/ImageFit/releases/download/v0.2.0/ImageFit-0.2.0-windows-x64.zip">Tải bản Windows x64</a>
+  <a class="more" href="imagefit/vi.html">Hướng dẫn &amp; SHA-256 →</a>
+</div>
+</div>
+<figure class="shot" style="border-radius:16px;padding:14px"><a href="imagefit/vi.html"><img src="imagefit.png" width="1200" height="850" alt="Ứng dụng ImageFit xử lý ảnh hàng loạt trên Windows"></a></figure>
+</div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap"><span>© 2026 KhietLabs · Security &amp; Local-First Software Studio</span>
 <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a><a href="https://github.com/KhietLabs">GitHub ↗</a></div></footer>
 </body></html>
-

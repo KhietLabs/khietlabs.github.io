@@ -1,11 +1,13 @@
 ﻿<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Security Operations &amp; Local-First Tools · KhietLabs</title><meta name="description" content="Self-hosted NOC/SOC shift handover, incident evidence reconciliation, anti-phishing link inspection, and local-first browser utilities by KhietLabs.">
-<meta name="theme-color" content="#082d32"><link rel="canonical" href="https://khietlabs.github.io/">
+<title>KhietLabs · Security Operations &amp; Local-First Browser Suite</title>
+<meta name="description" content="Self-hosted NOC/SOC incident handover platform (KhietLabs Ops) and zero-telemetry Manifest V3 security &amp; productivity extensions by KhietLabs.">
+<meta name="theme-color" content="#051a1e"><link rel="canonical" href="https://khietlabs.github.io/">
 <link rel="alternate" hreflang="en" href="https://khietlabs.github.io/"><link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/vi.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="KhietLabs">
-<meta property="og:title" content="Security Operations &amp; Local-First Tools · KhietLabs"><meta property="og:description" content="Self-hosted NOC/SOC shift handover, incident evidence reconciliation, anti-phishing link inspection, and local-first browser utilities by KhietLabs.">
+<meta property="og:title" content="KhietLabs · Security Operations &amp; Local-First Browser Suite">
+<meta property="og:description" content="Self-hosted NOC/SOC incident handover platform (KhietLabs Ops) and zero-telemetry Manifest V3 security &amp; productivity extensions.">
 <meta property="og:url" content="https://khietlabs.github.io/"><meta property="og:image" content="https://khietlabs.github.io/khietlabs.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="KhietLabs"><meta property="og:locale" content="en_US">
@@ -13,43 +15,156 @@
 <link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./avatar.png">
 <link rel="stylesheet" href="./studio.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="brand" href="./"><img src="./mark.svg" width="39" height="39" alt="">KhietLabs</a>
-<nav><a href="./#flagship">Security Ops</a>
-<a href="./#products">Extensions</a>
+<header><div class="wrap"><a class="brand" href="./"><img src="./mark.svg" width="36" height="36" alt="">KhietLabs</a>
+<nav><a href="#flagship">KhietLabs Ops</a>
+<a href="#products">Browser Suite v0.3</a>
+<a class="support" href="#desktop">Desktop</a>
 <a class="support" href="https://github.com/KhietLabs">GitHub</a>
 <a class="lang" hreflang="vi" lang="vi" href="./vi.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>Tiếng Việt</a></nav></div></header>
-<main id="main"><div class="hero"><div class="wrap"><div class="intro"><h1>Security operations <em>&amp; local-first tools.</em></h1>
-<p>Accountable NOC/SOC incident handover for operations teams, alongside zero-telemetry browser security and productivity utilities for Chrome, Edge, Windows, and Docker.</p>
-<div class="actions"><a class="btn" href="#flagship">Explore KhietLabs Ops <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div></div>
-<div class="folds" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i></div></div>
+
+<main id="main">
+<div class="hero"><div class="wrap"><div class="intro">
+<span class="eyebrow">● Zero-Telemetry · Local-First · Open Source</span>
+<h1>Security operations <em>&amp; local-first tools.</em></h1>
+<p>Accountable NOC/SOC incident coordination and shift handover for engineering teams, paired with security-hardened Manifest V3 utilities for Chrome, Edge, Firefox, Windows, and Docker.</p>
+<div class="actions">
+<a class="btn" href="https://khietlabs-ops.khietlabs.workers.dev/">Try KhietLabs Ops Live <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="btn-ghost" href="#products">Explore Browser Suite v0.3</a>
+</div></div></div>
+<div class="folds" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i></div></div>
+
+<div class="wrap">
+<div class="trust-strip">
+  <div class="trust-item"><strong>0 Bytes</strong><span>External telemetry or cloud tracking</span></div>
+  <div class="trust-item"><strong>4.5 ms</strong><span>Sequential NOC/SOC SLA risk forecast</span></div>
+  <div class="trust-item"><strong>MV3 · v0.3.0</strong><span>Minimal-permission browser security suite</span></div>
+  <div class="trust-item"><strong>SHA-256</strong><span>Deterministic builds &amp; Ed25519 licensing</span></div>
+</div>
+</div>
 
 <section class="wrap block" id="flagship">
-<div class="row"><h2>Security &amp; Operations Platform</h2><p>Windows x64 &amp; Multi-Host Linux Docker</p></div>
-<div class="product">
-<div><span class="meta">Flagship · NOC &amp; SOC Control Room · v20.1</span>
+<div class="row"><h2>Security &amp; Operations Platform</h2><p>Self-Hosted Windows x64 &amp; Multi-Host Linux Docker</p></div>
+<div class="flagship-card product">
+<div>
+<span class="meta">Flagship Platform · NOC &amp; SOC Control Room · v20.1</span>
 <h3>KhietLabs Ops</h3>
-<p>Coordinate live incidents from Zabbix 7 and Wazuh, forecast sequential SLA late risks in 4.5 ms, enforce two-party shift handover confirmation, and protect team vaults with Windows DPAPI, AES-256-GCM, TOTP 2FA, and mutual TLS 1.3.</p>
+<p>Ingest read-only Zabbix 7 and Wazuh alerts, forecast sequential SLA breach risks in 4.5 ms, enforce two-party shift handover accountability, and dispatch SSRF-safe Slack/Teams/Discord webhooks from an encrypted local vault.</p>
+<div class="pills">
+  <span class="pill">Zabbix 7 &amp; Wazuh</span>
+  <span class="pill">DPAPI + AES-256-GCM Vault</span>
+  <span class="pill">TOTP 2FA &amp; mTLS 1.3</span>
+  <span class="pill">Ed25519 Offline Licensing</span>
+  <span class="pill">Docker Ready</span>
+</div>
 <div class="actions">
-<a class="btn" href="https://khietlabs-ops.khietlabs.workers.dev/">Try Interactive Demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-<a class="more" href="https://github.com/KhietLabs/KhietLabs-Ops">Architecture &amp; GitHub ↗</a>
-<a class="more" href="https://khietlabs-ops.khietlabs.workers.dev/mau-ban-giao-ca">Free Handover Sheet ↗</a>
+<a class="btn" href="https://khietlabs-ops.khietlabs.workers.dev/">Launch Control Room Demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="more" href="https://github.com/KhietLabs/KhietLabs-Ops">GitHub &amp; Docker Deploy ↗</a>
+<a class="more" href="https://khietlabs-ops.khietlabs.workers.dev/mau-ban-giao-ca">Free Shift Handover Sheet ↗</a>
 </div></div>
 <figure class="shot"><a href="https://khietlabs-ops.khietlabs.workers.dev/"><img loading="eager" src="khietlabs-ops.png" width="1440" height="960" alt="KhietLabs Ops incident control room tracking Zabbix and Wazuh SLA deadlines"></a></figure>
 </div></section>
 
-<section class="wrap list block" id="products"><div class="row"><h2>Browser security &amp; productivity</h2><p>Open-source Manifest V3 extensions for Chrome and Edge</p></div><div class="grid"><article class="card"><div class="shot portrait"><img loading="lazy" src="linkcleaner.png" width="390" height="462" alt="LinkCleaner showing the original URL and a shorter result in Vietnamese"></div>
-<div class="copy"><span class="meta">Free · Microsoft Edge &amp; GitHub · 0.2.0 Security Edition</span><h3>LinkCleaner</h3><p>Detect Punycode/IDN homograph phishing domains, unwrap redirects (Google, Outlook SafeLinks), and strip tracking parameters locally.</p>
-<a class="more" href="linkcleaner/">Get LinkCleaner <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article><article class="card"><div class="shot"><img loading="lazy" src="tabmanager.png" width="1280" height="800" alt="Vietnamese tab search and saved session with selected pages"></div>
-<div class="copy"><span class="meta">Free · Chrome Store &amp; GitHub · 0.2.0</span><h3>TabManager</h3><p>Close extra duplicate tabs (preserving pins), copy Markdown tab lists, and selectively restore saved sessions.</p>
-<a class="more" href="tabmanager/">Get TabManager <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article><article class="card"><div class="shot portrait"><img loading="lazy" src="mediacontrol.png" width="370" height="483" alt="MediaControl speed and volume slider"></div>
-<div class="copy"><span class="meta">Free · Chrome Store &amp; GitHub · 0.2.0</span><h3>MediaControl</h3><p>Per-player speed &amp; volume profiles, Picture-in-Picture toggle, and local Web Audio EQ with Speech &amp; Night Limiter presets.</p>
-<a class="more" href="mediacontrol/">Get MediaControl <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article><article class="card"><div class="shot"><img loading="lazy" src="downloadorganizer.png" width="1280" height="967" alt="DownloadOrganizer preview and ordered rules in Vietnamese"></div>
-<div class="copy"><span class="meta">Chrome &amp; Edge · Free · 0.2.0</span><h3>DownloadOrganizer</h3><p>Quarantine disguised double-extension executables (*.pdf.exe), route downloads by deterministic rules, and export JSON backups.</p>
-<a class="more" href="downloadorganizer/">Get DownloadOrganizer <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article></div></section>
+<section class="wrap list block" id="products">
+<div class="row"><h2>Browser Security &amp; Productivity Suite</h2><p>Manifest V3 · Minimal Permissions · v0.3.0 Studio Edition</p></div>
+<div class="grid">
 
-<section class="wrap list block"><div class="row"><h2>Desktop utilities</h2><p>Free portable native app for Windows x64 · v0.2.0</p></div><article><img src="imagefit-icon.png" alt="" loading="lazy" width="56" height="56"><h3>ImageFit</h3>
-<p>Batch resize JPEG/PNG photos offline, strip EXIF/GPS metadata, and enforce target Max-KB byte ceilings with 1:1 &amp; 16:9 presets.</p><a class="more" href="imagefit/" aria-label="ImageFit guide">Download &amp; guide <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></article></section></main>
-<footer id="contact"><div class="wrap"><span>© 2026 KhietLabs</span>
+<article class="card">
+<div class="shot"><img loading="lazy" src="linkcleaner-hero.png" width="1280" height="800" alt="LinkCleaner v0.3.0 stripping tracking parameters and flagging IDN Punycode phishing"></div>
+<div class="copy">
+<span class="meta">Edge Store &amp; GitHub · Free · v0.3.0 Security</span>
+<h3>LinkCleaner</h3>
+<p>Strip UTM/click-ID trackers, unwrap Google &amp; Outlook SafeLinks redirects, and block Punycode IDN homograph phishing domains offline — including 1-click right-click Clean &amp; Copy.</p>
+<div class="pills">
+  <span class="pill">IDN Phishing Shield</span>
+  <span class="pill">Right-Click Clean &amp; Copy</span>
+  <span class="pill">SafeLinks Unwrap</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://microsoftedge.microsoft.com/addons/detail/ndahmckhcgojhiiikgcahkmpdkmkpjmi">Edge Add-ons</a>
+  <a class="more" href="linkcleaner/">Guide &amp; v0.3.0 ZIP →</a>
+</div>
+</div></article>
+
+<article class="card">
+<div class="shot"><img loading="lazy" src="tabmanager.png" width="1280" height="800" alt="TabManager v0.3.0 command workspace with KPI counters, domain pills, and saved sessions"></div>
+<div class="copy">
+<span class="meta">Chrome Web Store &amp; GitHub · Free · v0.3.0</span>
+<h3>TabManager</h3>
+<p>Full-tab session workspace with live KPI counters, 1-click Auto-Group by Domain, duplicate cleanup preserving pinned tabs, Markdown export, and selective session snapshots.</p>
+<div class="pills">
+  <span class="pill">1-Click Domain Grouping</span>
+  <span class="pill">Pin-Safe Deduplication</span>
+  <span class="pill">Session Snapshots</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/khietlabs-tabmanager/elpiimniechpoamkdiienpnhandfeidj">Chrome Web Store</a>
+  <a class="more" href="tabmanager/">Guide &amp; v0.3.0 ZIP →</a>
+</div>
+</div></article>
+
+<article class="card">
+<div class="shot"><img loading="lazy" src="mediacontrol-hero.png" width="1280" height="800" alt="MediaControl v0.3.0 Studio Audio Deck with 1.5x speed, PiP, and 600% preamp equalizer"></div>
+<div class="copy">
+<span class="meta">Chrome Web Store &amp; GitHub · Free · v0.3.0</span>
+<h3>MediaControl</h3>
+<p>Studio playback &amp; Web Audio deck: per-site speed/volume memory, Picture-in-Picture toggle, and 600% brickwall-protected preamp boost with Clear Speech &amp; Night Limiter EQ.</p>
+<div class="pills">
+  <span class="pill">600% Safe Audio Boost</span>
+  <span class="pill">Night Limiter &amp; Speech EQ</span>
+  <span class="pill">PiP &amp; Site Profiles</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://chromewebstore.google.com/detail/khietlabs-mediacontrol/ipfiachkcgabdaeipipdmmcomigpnljo">Chrome Web Store</a>
+  <a class="more" href="mediacontrol/">Guide &amp; v0.3.0 ZIP →</a>
+</div>
+</div></article>
+
+<article class="card">
+<div class="shot"><img loading="lazy" src="downloadorganizer.png" width="1280" height="800" alt="DownloadOrganizer v0.3.0 isolating disguised .pdf.exe malware into Quarantine"></div>
+<div class="copy">
+<span class="meta">Chrome &amp; Edge · Free · v0.3.0 Security</span>
+<h3>DownloadOrganizer</h3>
+<p>Automatically isolate disguised double-extension malware (*.pdf.exe, *.jpg.scr) into Quarantine/, simulate live folder routing rules before saving, and export JSON backups.</p>
+<div class="pills">
+  <span class="pill">.pdf.exe Malware Quarantine</span>
+  <span class="pill">Live Rule Simulator</span>
+  <span class="pill">JSON Rule Backup</span>
+</div>
+<div class="card-actions">
+  <a class="btn btn-sm" href="https://github.com/KhietLabs/DownloadOrganizer/releases/download/v0.3.0/DownloadOrganizer-0.3.0.zip">Download v0.3.0 ZIP</a>
+  <a class="more" href="downloadorganizer/">Setup Guide →</a>
+</div>
+</div></article>
+
+</div></section>
+
+<section class="wrap list block" id="desktop">
+<div class="row"><h2>Native Desktop Utilities</h2><p>Zero-dependency portable app for Windows x64 · v0.2.0</p></div>
+<div class="desktop-card">
+<div>
+<div class="desktop-head">
+  <img src="imagefit-icon.png" alt="" loading="lazy" width="52" height="52">
+  <div>
+    <span class="meta" style="margin-bottom:2px">Windows 10/11 x64 · 60 KB Native EXE · v0.2.0</span>
+    <h3>ImageFit</h3>
+  </div>
+</div>
+<p style="margin:10px 0 18px">Batch resize and convert JPEG/PNG photos 100% offline. Automatically strips sensitive EXIF/GPS camera metadata and binary-searches exact JPEG quality to meet strict Max-KB upload ceilings.</p>
+<div class="pills">
+  <span class="pill">Max-KB Binary Search</span>
+  <span class="pill">EXIF &amp; GPS Metadata Strip</span>
+  <span class="pill">1:1 · 16:9 · 4:3 Presets</span>
+</div>
+<div class="actions">
+  <a class="btn btn-sm" href="https://github.com/KhietLabs/ImageFit/releases/download/v0.2.0/ImageFit-0.2.0-windows-x64.zip">Download Windows x64</a>
+  <a class="more" href="imagefit/">Guide &amp; SHA-256 →</a>
+</div>
+</div>
+<figure class="shot" style="border-radius:16px;padding:14px"><a href="imagefit/"><img src="imagefit.png" width="1200" height="850" alt="ImageFit native Windows batch image resizer"></a></figure>
+</div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap"><span>© 2026 KhietLabs · Security &amp; Local-First Software Studio</span>
 <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a><a href="https://github.com/KhietLabs">GitHub ↗</a></div></footer>
 </body></html>
-
