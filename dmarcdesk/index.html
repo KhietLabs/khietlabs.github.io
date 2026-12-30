@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KhietLabs DMARC Desk · Local-First Multi-Tenant DMARC Audit Studio</title>
+    <meta
+      name="description"
+      content="Compare two periods of DMARC XML/GZ aggregate reports offline, separate raw SPF/DKIM from RFC 9989 alignment, and export isolated per-client HTML & CSV briefs with zero telemetry."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <div class="brand-group">
+          <a class="back-link" href="../">← KhietLabs Studio</a>
+          <div class="title-row">
+            <span class="kicker">KHIETLABS · EMAIL SECURITY FOR IT &amp; MSP TEAMS · v1.0</span>
+            <h1>DMARC Desk</h1>
+          </div>
+        </div>
+        <div class="top-controls">
+          <span id="tierBadge" class="tier-badge" data-pro="false">Free Tier (1 Client · 2 Domains)</span>
+          <button type="button" id="loadLicenseBtn" class="btn-outline-light" data-i="unlockPro">🔑 Load Pro License ($59)</button>
+          <input id="licenseInput" type="file" accept=".json,application/json" hidden />
+          <a class="btn-lime" href="https://github.com/KhietLabs/DMARC-Desk/releases/tag/v1.0.0" target="_blank" rel="noopener">CLI &amp; Batch ZIP ↗</a>
+          <select id="lang" aria-label="Language / Ngôn ngữ">
+            <option value="en">English</option>
+            <option value="vi">Tiếng Việt</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero-panel">
+        <div>
+          <h2 data-i="heroTitle">Compare two DMARC periods &amp; export isolated client briefs — 100% in your browser.</h2>
+          <p data-i="heroSub">
+            Drop RFC 7489 / 9990 aggregate XML or .xml.gz reports. Zero mailbox access, zero DNS changes, zero bytes uploaded. Distinguishes raw 3rd-party SPF/DKIM passes from true DMARC alignment and blocks cross-client data leaks.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button type="button" id="sampleBtn" class="btn-primary" data-i="loadSample">⚡ Load 3-Client MSP Sample (Period A → B)</button>
+          <button type="button" id="clearBtn" class="btn-secondary" data-i="clearAll">Clear Workspace</button>
+        </div>
+      </section>
+
+      <section class="ingest-grid">
+        <div class="drop-card">
+          <div class="card-head">
+            <strong data-i="periodATitle">Period A · Baseline Reports</strong>
+            <span id="countA" class="pill">0 files</span>
+          </div>
+          <p class="hint" data-i="periodAHint">Before DNS/DKIM change (.xml or .gz)</p>
+          <input id="filesA" type="file" multiple accept=".xml,.gz,application/xml,text/xml,application/gzip" />
+        </div>
+
+        <div class="drop-card">
+          <div class="card-head">
+            <strong data-i="periodBTitle">Period B · Current Reports</strong>
+            <span id="countB" class="pill">0 files</span>
+          </div>
+          <p class="hint" data-i="periodBHint">After DNS/DKIM change (.xml or .gz)</p>
+          <input id="filesB" type="file" multiple accept=".xml,.gz,application/xml,text/xml,application/gzip" />
+        </div>
+
+        <div class="drop-card">
+          <div class="card-head">
+            <strong data-i="mapTitle">MSP Domain → Client Map</strong>
+            <span class="pill pill-emerald" data-i="isolationTag">Tenant Isolation Gate ON</span>
+          </div>
+          <textarea id="clientMap" rows="3" spellcheck="false" placeholder="acme-pay.vn = Acme Fintech&#10;lotus-shop.vn = Lotus Retail"></textarea>
+        </div>
+      </section>
+
+      <div id="alerts" class="alerts" aria-live="polite"></div>
+
+      <section class="kpi-strip" id="kpiStrip">
+        <div class="kpi-card"><strong id="kpiClients">0</strong><span data-i="kpiClients">MSP Clients</span></div>
+        <div class="kpi-card"><strong id="kpiDomains">0</strong><span data-i="kpiDomains">Domains Audited</span></div>
+        <div class="kpi-card"><strong id="kpiMessages">0</strong><span data-i="kpiMessages">Period B Messages</span></div>
+        <div class="kpi-card"><strong id="kpiMisaligned">0</strong><span data-i="kpiMisaligned">Unaligned 3rd-Party ESP Msgs</span></div>
+      </section>
+
+      <section id="results" class="results-stack"></section>
+    </main>
+
+    <footer class="wrap foot">
+      <span>© 2026 KhietLabs · DMARC Desk v1.0.0 · Local-First Email Security (0 Bytes Telemetry)</span>
+      <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a>
+    </footer>
+
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
