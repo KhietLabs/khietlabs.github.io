@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://khietlabs.github.io/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/vi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/dmarcdesk/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/extensionreview/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/mediacontrol/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/mediacontrol/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/mediacontrol/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/mediacontrol/vi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/mediacontrol/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/mediacontrol/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/linkcleaner/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/linkcleaner/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/linkcleaner/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/linkcleaner/vi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/linkcleaner/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/linkcleaner/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/tabmanager/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/tabmanager/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/tabmanager/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/tabmanager/vi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/tabmanager/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/tabmanager/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/downloadorganizer/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/downloadorganizer/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/downloadorganizer/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/downloadorganizer/vi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/downloadorganizer/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/downloadorganizer/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/imagefit/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/imagefit/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/imagefit/vi.html"/>
+  </url>
+  <url>
+    <loc>https://khietlabs.github.io/imagefit/vi.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khietlabs.github.io/imagefit/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://khietlabs.github.io/imagefit/vi.html"/>
+  </url>
+</urlset>
