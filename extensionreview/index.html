@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KhietLabs Extension Review · Local-First MV3 Permission Drift &amp; Supply-Chain Audit Studio</title>
+    <meta
+      name="description"
+      content="Compare Period A vs. Period B Chrome & Edge extension snapshots across osquery, NinjaOne, and Microsoft Intune 100% offline. 42-API MV3 risk scoring, host containment algebra, and four-eyes approval register."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <div class="brand-group">
+          <a class="back-link" href="../">← KhietLabs Studio</a>
+          <div class="title-row">
+            <span class="kicker">KHIETLABS · ENDPOINT &amp; BROWSER SUPPLY-CHAIN SECURITY · v1.0</span>
+            <h1>Extension Review</h1>
+          </div>
+        </div>
+        <div class="top-controls">
+          <span id="tierBadge" class="tier-badge" data-pro="false">Free Tier (1 Audit Export · Preview All)</span>
+          <button type="button" id="loadLicenseBtn" class="btn-outline-light" data-i="unlockPro">🔑 Load Pro License ($79)</button>
+          <input id="licenseInput" type="file" accept=".json,application/json" hidden />
+          <a class="btn-lime" href="https://khietlabs.gumroad.com/l/extension-review" target="_blank" rel="noopener" data-i="buyPro">Buy Pro ($79) ↗</a>
+          <select id="lang" aria-label="Language / Ngôn ngữ">
+            <option value="en">English</option>
+            <option value="vi">Tiếng Việt</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero-panel">
+        <div>
+          <h2 data-i="heroTitle">Catch silent Chrome &amp; Edge permission escalations across osquery, NinjaOne &amp; Intune — 100% offline.</h2>
+          <p data-i="heroSub">
+            Compare Period A vs. Period B browser extension snapshots locally with zero cloud uploads. Scores 42 MV3 APIs + host wildcard containment, flags same-version manifest hash tampering, isolates telemetry gaps (DATA lane), and enforces four-eyes approval.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button type="button" id="sampleBtn" class="btn-primary" data-i="loadSample">⚡ Load 3-Source Fleet Sample (19 Tickets)</button>
+          <button type="button" id="exportCsvBtn" class="btn-secondary" data-i="exportCsv">⬇ Export Full CSV Register</button>
+        </div>
+      </section>
+
+      <section class="ingest-grid">
+        <div class="drop-card">
+          <div class="card-head">
+            <strong data-i="srcCardTitle">1 · Telemetry Source &amp; Tenant</strong>
+            <span class="pill pill-emerald">ER-MV3-1 Policy</span>
+          </div>
+          <p class="hint" data-i="srcCardHint">Supports osquery JSON, NinjaOne ER1 JSON/CSV, Intune CSV</p>
+          <div class="inline-inputs">
+            <select id="ingestSource">
+              <option value="osquery">osquery (Snapshot JSON)</option>
+              <option value="ninjaone">NinjaOne (ER1 Custom Field JSON/CSV)</option>
+              <option value="intune">Microsoft Intune (Remediation CSV)</option>
+            </select>
+            <input id="ingestTenant" type="text" value="client-prod" maxlength="40" placeholder="tenant-slug" aria-label="Tenant slug" />
+          </div>
+        </div>
+
+        <div class="drop-card">
+          <div class="card-head">
+            <strong data-i="periodATitle">2 · Period A Baseline Snapshot</strong>
+            <span id="fileALabel" class="pill">Sample loaded</span>
+          </div>
+          <p class="hint" data-i="periodAHint">Previous audit cycle (.json or .csv)</p>
+          <input id="fileA" type="file" accept=".json,.csv,application/json,text/csv" />
+        </div>
+
+        <div class="drop-card">
+          <div class="card-head">
+            <strong data-i="periodBTitle">3 · Period B Current Snapshot</strong>
+            <span id="fileBLabel" class="pill">Sample loaded</span>
+          </div>
+          <p class="hint" data-i="periodBHint">Current audit cycle (.json or .csv) — auto-diffs on drop</p>
+          <input id="fileB" type="file" accept=".json,.csv,application/json,text/csv" />
+        </div>
+      </section>
+
+      <div id="alerts" class="alerts" aria-live="polite"></div>
+
+      <section class="kpi-strip">
+        <div class="kpi-card kpi-p1"><strong id="kpiP1">0</strong><span data-i="kpiP1">P1 · Critical Escalations (≥75)</span></div>
+        <div class="kpi-card kpi-p2"><strong id="kpiP2">0</strong><span data-i="kpiP2">P2 · Permission &amp; Hash Drift</span></div>
+        <div class="kpi-card kpi-data"><strong id="kpiData">0</strong><span data-i="kpiData">DATA · Telemetry Scope Gaps</span></div>
+        <div class="kpi-card kpi-ok"><strong id="kpiDecided">0 / 0</strong><span data-i="kpiDecided">Four-Eyes Decisions Recorded</span></div>
+      </section>
+
+      <section class="workspace-grid">
+        <aside class="queue-pane">
+          <div class="queue-controls">
+            <div class="filter-pills" id="laneFilters"></div>
+            <div class="search-row">
+              <input id="searchBox" type="search" placeholder="Search extension, ID, host…" />
+              <select id="sourceFilter" aria-label="Filter by source">
+                <option value="">All sources</option>
+                <option value="osquery">osquery</option>
+                <option value="ninjaone">ninjaone</option>
+                <option value="intune">intune</option>
+              </select>
+            </div>
+          </div>
+          <div id="ticketList" class="ticket-list" role="listbox" aria-label="Extension review queue"></div>
+          <div id="queueFooter" class="queue-footer"></div>
+        </aside>
+
+        <article class="detail-pane" id="detailPane">
+          <div class="detail-section">
+            <div class="case-header">
+              <div>
+                <div class="case-meta" id="caseMeta"></div>
+                <h3 id="caseName"></h3>
+                <code class="ext-id" id="caseExtId"></code>
+              </div>
+              <div class="score-box">
+                <div class="score-main" id="caseScore"></div>
+                <span id="caseBand" class="band-pill"></span>
+              </div>
+            </div>
+
+            <div class="event-chips" id="caseEvents"></div>
+            <p class="where-line" id="caseWhere"></p>
+            <p class="why-line" id="caseWhy"></p>
+            <p class="calc-line" id="caseCalc"></p>
+            <div class="guard-note" id="caseNote"></div>
+          </div>
+
+          <div class="detail-section">
+            <h4 data-i="diffHeading">Manifest Permission &amp; Provenance Diff (Period A → Period B)</h4>
+            <table class="diff-table">
+              <thead>
+                <tr>
+                  <th data-i="colDim">Dimension</th>
+                  <th id="colHeadA">Period A</th>
+                  <th id="colHeadB">Period B</th>
+                </tr>
+              </thead>
+              <tbody id="diffBody"></tbody>
+            </table>
+            <details class="evidence-drawer">
+              <summary data-i="evidenceSummary">View Endpoint Scope, Record Pointer &amp; SHA-256 Chain of Custody</summary>
+              <pre id="evidenceJson"></pre>
+            </details>
+          </div>
+
+          <div class="detail-section">
+            <div class="decision-head">
+              <h4 data-i="decisionHeading">Four-Eyes Review &amp; Approval Register</h4>
+              <span id="decisionBadge" class="pill"></span>
+            </div>
+            <form id="decisionForm">
+              <div class="form-grid">
+                <label>
+                  <span data-i="lblOwner">System / Business Owner</span>
+                  <input name="owner" required maxlength="100" placeholder="e.g. linh.it" />
+                </label>
+                <label>
+                  <span data-i="lblReviewer">Security Reviewer (≠ Owner)</span>
+                  <input name="reviewer" required maxlength="100" placeholder="e.g. nam.soc" />
+                </label>
+                <label>
+                  <span data-i="lblDecision">Decision</span>
+                  <select name="decision" required>
+                    <option value="">Select decision…</option>
+                    <option value="NEEDS_DATA">NEEDS_DATA · Re-collect telemetry</option>
+                    <option value="APPROVE">APPROVE · Time-bounded approval</option>
+                    <option value="REJECT">REJECT · Block / remove via GPO/Intune</option>
+                    <option value="ACK">ACK · Acknowledge P3 non-escalating change</option>
+                  </select>
+                </label>
+                <label>
+                  <span data-i="lblDue">Action Due Date (UTC)</span>
+                  <input type="date" name="due" required />
+                </label>
+                <label>
+                  <span data-i="lblExpires">Approval Expires (UTC)</span>
+                  <input type="date" name="expires" />
+                </label>
+                <label>
+                  <span data-i="lblRef">Change / Jira / ServiceNow Ticket</span>
+                  <input name="external_ref" required maxlength="90" placeholder="e.g. SEC-2048" />
+                </label>
+                <label class="full-span">
+                  <span data-i="lblReason">Audit Rationale &amp; Next Enforcement Step</span>
+                  <textarea name="reason" rows="3" required maxlength="1000" placeholder="Document business justification, verified host scope, and Intune/GPO policy action."></textarea>
+                </label>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn-primary" data-i="btnRecord">✓ Record Four-Eyes Decision</button>
+                <button type="button" id="exportHtmlBtn" class="btn-secondary">⬇ Export Standalone HTML Audit Ticket</button>
+              </div>
+              <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <span>© 2026 KhietLabs · Extension Review v1.0.0 · Zero-Upload Endpoint Security (0 Bytes Telemetry)</span>
+      <div>
+        <a href="https://github.com/KhietLabs/Extension-Review" target="_blank" rel="noopener">CLI &amp; Collectors on GitHub ↗</a>
+        &nbsp;·&nbsp;
+        <a href="mailto:khietlabs@gmail.com">khietlabs@gmail.com</a>
+      </div>
+    </footer>
+
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
